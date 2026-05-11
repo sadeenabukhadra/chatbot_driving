@@ -94,5 +94,4 @@ https://chatbot-driving-git-deploy-sadeenabukhadras-projects.vercel.app/
  
 ## License
 This project is for educational purposes.
-## Author
-Sadeen Abu Khadra 
+
