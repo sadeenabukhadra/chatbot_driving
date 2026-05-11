@@ -66,7 +66,7 @@ This project uses GPT-4o-mini via OpenAI API to generate responses related to:
 
 Clone the repository:
 
-git clone [https://github.com/sadeenabukhadra/chatbot_driving.git]
+[git clone](https://github.com/sadeenabukhadra/chatbot_driving.git)
 
 Go to project folder:
 
@@ -90,7 +90,7 @@ http://localhost:3000
 
 ## Live Demo
 
-ROKHSA[https://chatbot-driving-git-deploy-sadeenabukhadras-projects.vercel.app/]
+[ROKHSA_BOT](https://chatbot-driving-git-deploy-sadeenabukhadras-projects.vercel.app/)
  
 ## License
 This project is for educational purposes.
